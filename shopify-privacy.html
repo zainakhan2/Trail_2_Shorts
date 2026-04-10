@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Privacy Policy — Trail Shorts GTM</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--surface:#f8f9fc;--surface2:#eef1f6;--border:#d8dde6;--text:#1a1a2e;--text-dim:#5a6175;--accent:#2563eb;--accent2:#7c3aed;--green:#059669;--yellow:#d97706;--red:#dc2626;--orange:#ea580c}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+a{color:var(--accent);text-decoration:none;transition:color .2s}a:hover{color:var(--accent2)}
+.container{max-width:1100px;margin:0 auto;padding:0 32px}
+nav{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 0;position:sticky;top:0;z-index:100;backdrop-filter:blur(12px);background:rgba(248,249,252,.92)}
+nav .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+nav .logo{font-family:'Space Mono',monospace;font-weight:700;font-size:16px;color:var(--accent)}
+nav .links{display:flex;gap:16px;font-size:13px;flex-wrap:wrap}
+nav .links a{color:var(--text-dim);padding:4px 0}nav .links a:hover,nav .links a.active{color:var(--accent)}
+.hero{padding:48px 0 32px;border-bottom:1px solid var(--border)}
+.hero h1{font-family:'Space Mono',monospace;font-size:clamp(24px,3.5vw,40px);font-weight:700;letter-spacing:-1px;background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+.hero p{color:var(--text-dim);font-size:15px;max-width:700px}
+.back{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--text-dim);margin-bottom:20px}.back:hover{color:var(--accent)}
+.section{padding:32px 0}
+.section h2{font-family:'Space Mono',monospace;font-size:20px;color:var(--accent);margin-bottom:16px;padding-bottom:8px;border-bottom:1px solid var(--border)}
+.section h3{font-size:17px;font-weight:600;margin:20px 0 10px;color:var(--text)}
+.section h4{font-size:14px;font-weight:600;color:var(--accent2);margin:16px 0 8px}
+.section p,.section li{font-size:14px;color:var(--text-dim);line-height:1.7}
+.section ul{padding-left:20px;margin:8px 0}
+.section li{margin-bottom:6px}
+.section strong{color:var(--text)}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0}
+th{text-align:left;padding:10px 12px;background:var(--surface2);color:var(--text-dim);font-size:11px;text-transform:uppercase;letter-spacing:1px;border-bottom:2px solid var(--border)}
+td{padding:10px 12px;border-bottom:1px solid var(--border)}
+tr:hover{background:rgba(37,99,235,.03)}
+.highlight-row td{background:rgba(37,99,235,.05);font-weight:600}
+.warn{color:var(--red);font-weight:700}
+.good{color:var(--green);font-weight:600}
+.ok{color:var(--yellow)}
+.tabs{display:flex;gap:8px;margin:16px 0;flex-wrap:wrap}
+.tab{padding:8px 18px;border-radius:8px;border:1px solid var(--border);background:var(--surface);cursor:pointer;font-size:13px;font-weight:500;transition:all .2s;color:var(--text-dim)}
+.tab:hover{border-color:var(--accent);color:var(--text)}
+.tab.active{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+.tab-content{display:none}.tab-content.active{display:block;animation:fadeIn .3s}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.stat-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:16px 0}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px;text-align:center}
+.stat-n{font-family:'Space Mono',monospace;font-size:26px;font-weight:700;color:var(--accent)}
+.stat-l{font-size:11px;color:var(--text-dim);text-transform:uppercase;letter-spacing:1px;margin-top:2px}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+a.card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:18px;transition:all .2s;text-decoration:none;color:inherit}
+a.card:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 8px 24px rgba(37,99,235,.1)}
+.card h3{font-size:16px;font-weight:600;margin-bottom:4px;color:var(--text)}.card p{font-size:13px;color:var(--text-dim)}
+.card .meta{font-family:'Space Mono',monospace;font-size:11px;color:var(--accent);margin-top:8px}
+.badge{font-family:'Space Mono',monospace;font-size:10px;font-weight:700;padding:3px 8px;border-radius:5px;display:inline-block;margin-bottom:6px}
+.b-g{background:rgba(5,150,105,.1);color:var(--green)}.b-b{background:rgba(37,99,235,.1);color:var(--accent)}.b-p{background:rgba(124,58,237,.1);color:var(--accent2)}.b-r{background:rgba(220,38,38,.1);color:var(--red)}.b-y{background:rgba(217,119,6,.1);color:var(--yellow)}
+.progress{width:100%;height:4px;background:var(--surface2);border-radius:2px;margin-top:8px;overflow:hidden}
+.progress-fill{height:100%;background:linear-gradient(90deg,var(--green),var(--accent));border-radius:2px}
+.manifesto{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:28px;margin:24px 0}
+.manifesto h3{font-size:18px;color:var(--accent);margin-bottom:12px}
+.manifesto p{font-size:14px;color:var(--text-dim);margin-bottom:12px}
+.manifesto strong{color:var(--text)}
+.vision-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:16px 0}
+.vision-card{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:16px}
+.vision-card h4{font-size:14px;color:var(--accent);margin-bottom:6px}
+.vision-card p{font-size:12px;color:var(--text-dim)}
+.article{max-width:800px;margin:0 auto}
+.article p{font-size:15px;color:var(--text-dim);line-height:1.8;margin-bottom:16px}
+.article h3{font-size:20px;color:var(--text);margin:28px 0 12px}
+.article h4{font-size:16px;color:var(--accent);margin:20px 0 8px}
+.article strong{color:var(--text)}
+.article ul,.article ol{padding-left:24px;margin:12px 0}
+.article li{font-size:14px;color:var(--text-dim);line-height:1.7;margin-bottom:6px}
+.cta-box{background:linear-gradient(135deg,rgba(37,99,235,.06),rgba(124,58,237,.06));border:1px solid var(--accent);border-radius:10px;padding:24px;margin:24px 0;text-align:center}
+.cta-box h4{color:var(--accent);margin-bottom:8px}.cta-box p{font-size:14px;color:var(--text-dim);margin:0}
+.tag{display:inline-block;font-size:11px;padding:3px 10px;border-radius:20px;background:var(--surface);border:1px solid var(--border);color:var(--text-dim);margin:0 4px 4px 0}
+.shopify-section{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:24px;margin:16px 0}
+.shopify-section h3{margin-top:0}
+.config-tool{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:24px;margin:16px 0}
+.config-row{display:flex;align-items:center;gap:16px;padding:12px 0;border-bottom:1px solid var(--border);flex-wrap:wrap}
+.config-row:last-child{border-bottom:none}
+.config-label{font-weight:600;min-width:140px;font-size:14px}
+.config-options{display:flex;gap:8px;flex-wrap:wrap}
+.config-opt{padding:8px 16px;border-radius:8px;border:1px solid var(--border);background:var(--bg);cursor:pointer;font-size:13px;transition:all .2s;color:var(--text-dim)}
+.config-opt:hover{border-color:var(--accent);color:var(--text)}
+.config-opt.selected{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+.config-result{background:linear-gradient(135deg,rgba(37,99,235,.04),rgba(124,58,237,.04));border:1px solid var(--accent);border-radius:10px;padding:24px;margin:20px 0}
+.config-price{font-family:'Space Mono',monospace;font-size:36px;font-weight:700;color:var(--accent)}
+.config-savings{font-size:14px;color:var(--green);margin-top:4px}
+a.file-row{display:flex;align-items:center;gap:12px;padding:12px 16px;background:var(--surface);border:1px solid var(--border);border-radius:8px;margin-bottom:6px;transition:all .2s;text-decoration:none;color:inherit}
+a.file-row:hover{border-color:var(--accent);background:var(--surface2)}
+.file-icon{width:32px;height:32px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0}
+.fi-md{background:rgba(37,99,235,.1);color:var(--accent)}.fi-xlsx{background:rgba(5,150,105,.1);color:var(--green)}.fi-docx{background:rgba(124,58,237,.1);color:var(--accent2)}
+.file-info{flex:1}.file-info h4{font-size:14px;font-weight:600}.file-info p{font-size:12px;color:var(--text-dim)}
+.file-words{font-family:'Space Mono',monospace;font-size:11px;color:var(--accent)}
+.dl-tag{font-size:11px;color:var(--accent);opacity:.6}
+.sev-c{color:var(--red);font-weight:700}.sev-h{color:var(--orange);font-weight:600}.sev-m{color:var(--yellow)}.sev-l{color:var(--green)}
+.st-f{color:var(--green);font-weight:700}.st-o{color:var(--red);font-weight:600}.st-a{color:var(--text-dim)}.st-d{color:var(--yellow)}
+.sub-card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:14px 16px;margin-bottom:8px;transition:all .2s;text-decoration:none;color:inherit}
+.sub-card:hover{border-color:var(--accent);background:var(--surface2);transform:translateX(4px)}
+.sub-card h4{font-size:14px;font-weight:600;color:var(--accent);margin-bottom:2px}
+.sub-card p{font-size:12px;color:var(--text-dim);margin:0}
+.task-check{list-style:none;padding:0;margin:8px 0}
+.task-check li{padding:8px 12px;border-bottom:1px solid var(--border);font-size:13px;color:var(--text-dim)}
+.task-check li::before{content:'☐ ';color:var(--accent);font-weight:700}
+footer{text-align:center;padding:32px;color:var(--text-dim);font-size:12px;border-top:1px solid var(--border);margin-top:32px}
+@media(max-width:768px){.container{padding:0 16px}.card-grid{grid-template-columns:1fr}.stat-row{grid-template-columns:repeat(2,1fr)}nav .links{gap:10px;font-size:12px}}
+</style></head><body><nav><div class="container"><a href="index.html" class="logo">TRAIL SHORTS GTM</a><div class="links"><a href="index.html" class="">Dashboard</a><a href="executive-summary.html" class="">Executive Summary</a><a href="financials.html" class="">Financials</a><a href="projections.html" class="">Projections</a><a href="tasks.html" class="">Action Plan</a><a href="tracker.html" class="">Tracker</a><a href="gaps.html" class="">Gaps</a><a href="content.html" class="">Content</a><a href="shopify.html" class="">Shopify</a></div></div></nav><div class="container"><a href="shopify.html" class="back">← Shopify Store Copy</a><div class="hero"><h1>🔒 Privacy Policy</h1><p>GDPR and UK GDPR compliant. Paste-ready for Shopify legal pages.</p></div><div class="section article"><h3>1. Who We Are</h3><p>[Brand Name] Ltd is the data controller responsible for your personal data. Registered in England and Wales, Company No. [NUMBER]. ICO Registration No. [NUMBER].</p><p>Contact: hello@[brand].com</p><h3>2. What Data We Collect</h3><table><tr><th>Data Type</th><th>Examples</th><th>Why We Collect It</th><th>Legal Basis</th></tr><tr><td><strong>Identity</strong></td><td>Name, email</td><td>Process orders, send confirmations</td><td>Contract performance</td></tr><tr><td><strong>Contact</strong></td><td>Address, phone</td><td>Deliver orders, CS communication</td><td>Contract performance</td></tr><tr><td><strong>Transaction</strong></td><td>Order history, payment method (not card numbers)</td><td>Fulfil orders, process refunds</td><td>Contract performance</td></tr><tr><td><strong>Technical</strong></td><td>IP address, browser, device, cookies</td><td>Site functionality, analytics, fraud prevention</td><td>Legitimate interest</td></tr><tr><td><strong>Marketing</strong></td><td>Email preferences, Klaviyo engagement</td><td>Send newsletters and offers (opt-in only)</td><td>Consent</td></tr><tr><td><strong>Usage</strong></td><td>Pages viewed, time on site, click patterns</td><td>Improve website experience</td><td>Legitimate interest</td></tr></table><h3>3. How We Use Your Data</h3><p>We use your data to: fulfil and deliver orders, process payments and refunds, communicate about your order (shipping, delivery), send marketing emails (only with your explicit consent), improve our website and products, prevent fraud, and comply with legal obligations (tax records, consumer law).</p><p>We will <strong>never</strong> sell your personal data to third parties.</p><h3>4. Who We Share Data With</h3><table><tr><th>Third Party</th><th>Purpose</th><th>Data Shared</th></tr><tr><td>Shopify</td><td>E-commerce platform</td><td>Order data, payment processing</td></tr><tr><td>Evri / Royal Mail</td><td>Shipping carriers</td><td>Name, address, phone (for delivery)</td></tr><tr><td>Klaviyo</td><td>Email marketing</td><td>Email, name, purchase history (opted-in users)</td></tr><tr><td>Google Analytics (GA4)</td><td>Website analytics</td><td>Anonymised usage data, IP (anonymised)</td></tr><tr><td>Meta (Facebook/Instagram)</td><td>Advertising measurement</td><td>Hashed email, purchase events (via CAPI)</td></tr><tr><td>Wise</td><td>Payment processing</td><td>Transaction data</td></tr><tr><td>Xero</td><td>Accounting</td><td>Invoice data, transaction records</td></tr></table><p>All third-party processors are contractually bound to protect your data and process it only on our instructions.</p><h3>5. Cookies</h3><p>We use cookies for: essential site functionality (cart, checkout), analytics (Google Analytics — anonymised), marketing (Meta Pixel, TikTok Pixel — with consent), and preferences (currency, language).</p><p>You can manage cookie preferences via the cookie banner (powered by CookieYes) that appears on your first visit. You can change your preferences at any time via the cookie settings link in our footer.</p><p>For more information, see our Cookie Policy (accessible via the CookieYes banner).</p><h3>6. Your Rights (UK GDPR / EU GDPR)</h3><p>You have the right to:</p><ul><li><strong>Access</strong> — request a copy of the data we hold about you</li><li><strong>Rectification</strong> — correct inaccurate data</li><li><strong>Erasure</strong> — request deletion of your data ("right to be forgotten")</li><li><strong>Restrict processing</strong> — limit how we use your data</li><li><strong>Data portability</strong> — receive your data in a machine-readable format</li><li><strong>Object</strong> — object to processing based on legitimate interest</li><li><strong>Withdraw consent</strong> — unsubscribe from marketing at any time (every email has an unsubscribe link)</li></ul><p>To exercise any right, email hello@[brand].com. We will respond within 30 days (UK GDPR requirement).</p><h3>7. Data Retention</h3><table><tr><th>Data Type</th><th>Retention Period</th><th>Reason</th></tr><tr><td>Order records</td><td>6 years</td><td>UK tax law (HMRC)</td></tr><tr><td>Customer account</td><td>Until deletion requested</td><td>Ongoing service</td></tr><tr><td>Marketing data</td><td>Until unsubscribe or 24 months inactive</td><td>Consent-based</td></tr><tr><td>Analytics data</td><td>14 months (GA4 default)</td><td>Website improvement</td></tr><tr><td>CS correspondence</td><td>24 months</td><td>Service quality + dispute resolution</td></tr></table><h3>8. Data Security</h3><p>We protect your data through: SSL/TLS encryption on all pages, PCI-DSS compliant payment processing (via Shopify Payments), two-factor authentication on all admin accounts, regular security updates, and limited staff access to personal data.</p><h3>9. International Transfers</h3><p>Some of our processors (Shopify, Google, Meta) may transfer data outside the UK/EEA. These transfers are protected by Standard Contractual Clauses (SCCs) or adequacy decisions as required by UK GDPR Article 46.</p><h3>10. Children</h3><p>Our products and website are not directed at individuals under 16. We do not knowingly collect data from children. If you believe we have collected data from a child, please contact us immediately.</p><h3>11. Complaints</h3><p>If you are unhappy with how we handle your data, you can lodge a complaint with the Information Commissioner's Office (ICO): ico.org.uk | 0303 123 1113. If you are in the EU, you may also contact your local Data Protection Authority.</p><p><em>Last updated: [Month] 2026</em></p></div></div><footer>Modular-Liner Trail Running Shorts — D2C Brand GTM | <a href="files.html">All Files</a> · <a href="cashflow.html">Cash Flow Model</a> · <a href="configurator.html">Configurator</a></footer></body></html>

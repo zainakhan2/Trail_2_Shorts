@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>P0A: Competitive Intelligence Summary — Trail Shorts GTM</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--surface:#f8f9fc;--surface2:#eef1f6;--border:#d8dde6;--text:#1a1a2e;--text-dim:#5a6175;--accent:#2563eb;--accent2:#7c3aed;--green:#059669;--yellow:#d97706;--red:#dc2626;--orange:#ea580c}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+a{color:var(--accent);text-decoration:none;transition:color .2s}a:hover{color:var(--accent2)}
+.container{max-width:1100px;margin:0 auto;padding:0 32px}
+nav{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 0;position:sticky;top:0;z-index:100;backdrop-filter:blur(12px);background:rgba(248,249,252,.92)}
+nav .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+nav .logo{font-family:'Space Mono',monospace;font-weight:700;font-size:16px;color:var(--accent)}
+nav .links{display:flex;gap:16px;font-size:13px;flex-wrap:wrap}
+nav .links a{color:var(--text-dim);padding:4px 0}nav .links a:hover,nav .links a.active{color:var(--accent)}
+.hero{padding:48px 0 32px;border-bottom:1px solid var(--border)}
+.hero h1{font-family:'Space Mono',monospace;font-size:clamp(24px,3.5vw,40px);font-weight:700;letter-spacing:-1px;background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+.hero p{color:var(--text-dim);font-size:15px;max-width:700px}
+.back{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--text-dim);margin-bottom:20px}.back:hover{color:var(--accent)}
+.section{padding:32px 0}
+.section h2{font-family:'Space Mono',monospace;font-size:20px;color:var(--accent);margin-bottom:16px;padding-bottom:8px;border-bottom:1px solid var(--border)}
+.section h3{font-size:17px;font-weight:600;margin:20px 0 10px;color:var(--text)}
+.section h4{font-size:14px;font-weight:600;color:var(--accent2);margin:16px 0 8px}
+.section p,.section li{font-size:14px;color:var(--text-dim);line-height:1.7}
+.section ul{padding-left:20px;margin:8px 0}
+.section li{margin-bottom:6px}
+.section strong{color:var(--text)}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0}
+th{text-align:left;padding:10px 12px;background:var(--surface2);color:var(--text-dim);font-size:11px;text-transform:uppercase;letter-spacing:1px;border-bottom:2px solid var(--border)}
+td{padding:10px 12px;border-bottom:1px solid var(--border)}
+tr:hover{background:rgba(37,99,235,.03)}
+.highlight-row td{background:rgba(37,99,235,.05);font-weight:600}
+.warn{color:var(--red);font-weight:700}
+.good{color:var(--green);font-weight:600}
+.ok{color:var(--yellow)}
+.tabs{display:flex;gap:8px;margin:16px 0;flex-wrap:wrap}
+.tab{padding:8px 18px;border-radius:8px;border:1px solid var(--border);background:var(--surface);cursor:pointer;font-size:13px;font-weight:500;transition:all .2s;color:var(--text-dim)}
+.tab:hover{border-color:var(--accent);color:var(--text)}
+.tab.active{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+.tab-content{display:none}.tab-content.active{display:block;animation:fadeIn .3s}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.stat-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:16px 0}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px;text-align:center}
+.stat-n{font-family:'Space Mono',monospace;font-size:26px;font-weight:700;color:var(--accent)}
+.stat-l{font-size:11px;color:var(--text-dim);text-transform:uppercase;letter-spacing:1px;margin-top:2px}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+a.card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:18px;transition:all .2s;text-decoration:none;color:inherit}
+a.card:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 8px 24px rgba(37,99,235,.1)}
+.card h3{font-size:16px;font-weight:600;margin-bottom:4px;color:var(--text)}.card p{font-size:13px;color:var(--text-dim)}
+.card .meta{font-family:'Space Mono',monospace;font-size:11px;color:var(--accent);margin-top:8px}
+.badge{font-family:'Space Mono',monospace;font-size:10px;font-weight:700;padding:3px 8px;border-radius:5px;display:inline-block;margin-bottom:6px}
+.b-g{background:rgba(5,150,105,.1);color:var(--green)}.b-b{background:rgba(37,99,235,.1);color:var(--accent)}.b-p{background:rgba(124,58,237,.1);color:var(--accent2)}.b-r{background:rgba(220,38,38,.1);color:var(--red)}.b-y{background:rgba(217,119,6,.1);color:var(--yellow)}
+.progress{width:100%;height:4px;background:var(--surface2);border-radius:2px;margin-top:8px;overflow:hidden}
+.progress-fill{height:100%;background:linear-gradient(90deg,var(--green),var(--accent));border-radius:2px}
+.manifesto{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:28px;margin:24px 0}
+.manifesto h3{font-size:18px;color:var(--accent);margin-bottom:12px}
+.manifesto p{font-size:14px;color:var(--text-dim);margin-bottom:12px}
+.manifesto strong{color:var(--text)}
+.vision-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:16px 0}
+.vision-card{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:16px}
+.vision-card h4{font-size:14px;color:var(--accent);margin-bottom:6px}
+.vision-card p{font-size:12px;color:var(--text-dim)}
+.article{max-width:800px;margin:0 auto}
+.article p{font-size:15px;color:var(--text-dim);line-height:1.8;margin-bottom:16px}
+.article h3{font-size:20px;color:var(--text);margin:28px 0 12px}
+.article h4{font-size:16px;color:var(--accent);margin:20px 0 8px}
+.article strong{color:var(--text)}
+.article ul,.article ol{padding-left:24px;margin:12px 0}
+.article li{font-size:14px;color:var(--text-dim);line-height:1.7;margin-bottom:6px}
+.cta-box{background:linear-gradient(135deg,rgba(37,99,235,.06),rgba(124,58,237,.06));border:1px solid var(--accent);border-radius:10px;padding:24px;margin:24px 0;text-align:center}
+.cta-box h4{color:var(--accent);margin-bottom:8px}.cta-box p{font-size:14px;color:var(--text-dim);margin:0}
+.tag{display:inline-block;font-size:11px;padding:3px 10px;border-radius:20px;background:var(--surface);border:1px solid var(--border);color:var(--text-dim);margin:0 4px 4px 0}
+.shopify-section{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:24px;margin:16px 0}
+.shopify-section h3{margin-top:0}
+.config-tool{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:24px;margin:16px 0}
+.config-row{display:flex;align-items:center;gap:16px;padding:12px 0;border-bottom:1px solid var(--border);flex-wrap:wrap}
+.config-row:last-child{border-bottom:none}
+.config-label{font-weight:600;min-width:140px;font-size:14px}
+.config-options{display:flex;gap:8px;flex-wrap:wrap}
+.config-opt{padding:8px 16px;border-radius:8px;border:1px solid var(--border);background:var(--bg);cursor:pointer;font-size:13px;transition:all .2s;color:var(--text-dim)}
+.config-opt:hover{border-color:var(--accent);color:var(--text)}
+.config-opt.selected{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+.config-result{background:linear-gradient(135deg,rgba(37,99,235,.04),rgba(124,58,237,.04));border:1px solid var(--accent);border-radius:10px;padding:24px;margin:20px 0}
+.config-price{font-family:'Space Mono',monospace;font-size:36px;font-weight:700;color:var(--accent)}
+.config-savings{font-size:14px;color:var(--green);margin-top:4px}
+a.file-row{display:flex;align-items:center;gap:12px;padding:12px 16px;background:var(--surface);border:1px solid var(--border);border-radius:8px;margin-bottom:6px;transition:all .2s;text-decoration:none;color:inherit}
+a.file-row:hover{border-color:var(--accent);background:var(--surface2)}
+.file-icon{width:32px;height:32px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0}
+.fi-md{background:rgba(37,99,235,.1);color:var(--accent)}.fi-xlsx{background:rgba(5,150,105,.1);color:var(--green)}.fi-docx{background:rgba(124,58,237,.1);color:var(--accent2)}
+.file-info{flex:1}.file-info h4{font-size:14px;font-weight:600}.file-info p{font-size:12px;color:var(--text-dim)}
+.file-words{font-family:'Space Mono',monospace;font-size:11px;color:var(--accent)}
+.dl-tag{font-size:11px;color:var(--accent);opacity:.6}
+.sev-c{color:var(--red);font-weight:700}.sev-h{color:var(--orange);font-weight:600}.sev-m{color:var(--yellow)}.sev-l{color:var(--green)}
+.st-f{color:var(--green);font-weight:700}.st-o{color:var(--red);font-weight:600}.st-a{color:var(--text-dim)}.st-d{color:var(--yellow)}
+.sub-card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:14px 16px;margin-bottom:8px;transition:all .2s;text-decoration:none;color:inherit}
+.sub-card:hover{border-color:var(--accent);background:var(--surface2);transform:translateX(4px)}
+.sub-card h4{font-size:14px;font-weight:600;color:var(--accent);margin-bottom:2px}
+.sub-card p{font-size:12px;color:var(--text-dim);margin:0}
+.task-check{list-style:none;padding:0;margin:8px 0}
+.task-check li{padding:8px 12px;border-bottom:1px solid var(--border);font-size:13px;color:var(--text-dim)}
+.task-check li::before{content:'☐ ';color:var(--accent);font-weight:700}
+footer{text-align:center;padding:32px;color:var(--text-dim);font-size:12px;border-top:1px solid var(--border);margin-top:32px}
+@media(max-width:768px){.container{padding:0 16px}.card-grid{grid-template-columns:1fr}.stat-row{grid-template-columns:repeat(2,1fr)}nav .links{gap:10px;font-size:12px}}
+</style></head><body><nav><div class="container"><a href="index.html" class="logo">TRAIL SHORTS GTM</a><div class="links"><a href="index.html" class="">Dashboard</a><a href="executive-summary.html" class="">Executive Summary</a><a href="financials.html" class="">Financials</a><a href="projections.html" class="">Projections</a><a href="tasks.html" class="">Action Plan</a><a href="tracker.html" class="">Tracker</a><a href="gaps.html" class="">Gaps</a><a href="content.html" class="">Content</a><a href="shopify.html" class="">Shopify</a></div></div></nav><div class="container"><a href="project-p0.html" class="back">← P0: Market Research</a><div class="hero"><h1>P0A: Competitive Intelligence Summary</h1><p>Key insights from the running shorts market intelligence database. 5-tier pricing analysis, feature comparison, and competitive positioning.</p></div><div class="section"><a class="file-row" href="files/P0A_Running_Shorts_Market_Intelligence.xlsx" download><div class="file-icon fi-xlsx">XLSX</div><div class="file-info"><h4>P0A: Market Intelligence (Full Data)</h4><p>Full competitive pricing database with 18+ data points per product</p></div><span class="dl-tag">Download →</span></a></div><div class="section"><h2>5-Tier Competitive Pricing Landscape</h2><table><tr><th>Tier</th><th>Price Range</th><th>Key Brands</th><th>Our Position</th></tr><tr><td><strong>Ultra-Budget</strong></td><td>£10-20</td><td>Baleaf, ARSUXEO, Amazon basics</td><td>Below us — no DWR, no modular, poor construction</td></tr><tr><td><strong>Budget</strong></td><td>£20-35</td><td>Decathlon Evadict, Karrimor</td><td style="color:var(--accent);font-weight:700">⬅ OUR OUTER (£28) sits here with premium features</td></tr><tr><td><strong>Mid-Range</strong></td><td>£35-55</td><td>262 Running (£29-42), Ronhill, Inov-8</td><td style="color:var(--accent);font-weight:700">⬅ OUR BUNDLE (£39) sits here — modular system at mid-range price</td></tr><tr><td><strong>Premium</strong></td><td>£55-85</td><td>Salomon, Nike Trail, Patagonia Strider, Brooks</td><td>Above us — we offer comparable features at 40-50% lower price</td></tr><tr><td><strong>Ultra-Premium</strong></td><td>£85+</td><td>Path Projects (£88+), Satisfy (£95+), Soar (£100+)</td><td>2x+ our price — Path Projects is only modular competitor</td></tr></table></div><div class="section"><h2>Competitive Feature Matrix</h2><table><tr><th>Feature</th><th>Path Projects</th><th>Salomon</th><th>262 Running</th><th>Nike Trail</th><th>Patagonia</th><th>Us</th></tr><tr><td>Modular liner</td><td style="color:var(--green)">✅ Yes</td><td>❌</td><td>❌</td><td>❌</td><td>❌</td><td style="color:var(--green);font-weight:700">✅ Yes</td></tr><tr><td>Women's sizing</td><td style="color:var(--red)">❌ Men's only</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td><td style="color:var(--green);font-weight:700">✅ Day 1</td></tr><tr><td>DWR treatment</td><td>✅ C6</td><td>✅ C6</td><td>❌</td><td>Partial</td><td>✅ PFC-free</td><td style="color:var(--green);font-weight:700">✅ C0 PFC-free</td></tr><tr><td>Phone pocket (Pro Max)</td><td style="color:var(--red)">❌ Too small</td><td>Partial</td><td>❌</td><td>Partial</td><td style="color:var(--red)">❌ Too small</td><td style="color:var(--green);font-weight:700">✅ 170×85mm</td></tr><tr><td>XS-3XL range</td><td>❌ S-XL</td><td>❌ S-XL</td><td>❌ S-XL</td><td>❌ S-XXL</td><td>✅ XS-3XL</td><td style="color:var(--green);font-weight:700">✅ XS-3XL</td></tr><tr><td>Price (system)</td><td style="color:var(--red)">£88+</td><td>£55-65</td><td>£29-42</td><td>£45-65</td><td>£55-85</td><td style="color:var(--green);font-weight:700">£39</td></tr><tr><td>EU PFAS compliant</td><td style="color:var(--red)">❌ C6</td><td style="color:var(--red)">❌ C6</td><td>N/A</td><td>Unknown</td><td>✅</td><td style="color:var(--green);font-weight:700">✅</td></tr></table></div><div class="section"><h2>Competitive Positioning Summary</h2><p><strong>Our unique intersection:</strong> We are the ONLY brand globally that offers all 5 of these features simultaneously:</p><ul><li>Modular snap-in/snap-out liner system</li><li>Women's sizing from Day 1</li><li>C0 PFC-free DWR (France/Denmark compliant)</li><li>Phone pocket fits iPhone 16 Pro Max with case (170×85mm)</li><li>Price under £50 for the complete system</li></ul><p>Path Projects is the only modular competitor but is men's only, £88+, US-based with no EU distribution, and uses C6 fluorocarbon DWR (non-compliant with France PFAS ban). We have zero direct competition in our specific positioning.</p></div><div class="section"><h2>Market Size Estimates</h2><table><tr><th>Metric</th><th>UK</th><th>France</th><th>EU (Total)</th></tr><tr><td>Trail runners (active)</td><td>~800,000</td><td>~1,200,000</td><td>~5,000,000</td></tr><tr><td>Shorts purchases/year</td><td>~400,000</td><td>~600,000</td><td>~2,500,000</td></tr><tr><td>Premium segment (£30+)</td><td>~120,000</td><td>~180,000</td><td>~750,000</td></tr><tr><td>Addressable (modular-interested)</td><td>~36,000</td><td>~54,000</td><td>~225,000</td></tr><tr><td>Year 1 SOM (realistic)</td><td>200-400</td><td>50-100</td><td>250-500</td></tr></table></div></div><footer>Modular-Liner Trail Running Shorts — D2C Brand GTM | <a href="files.html">All Files</a> · <a href="cashflow.html">Cash Flow Model</a> · <a href="configurator.html">Configurator</a></footer></body></html>
