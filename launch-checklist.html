@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Launch Checklist</title><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"><style>
+:root{--bg:#ffffff;--surface:#f8f9fc;--surface2:#eef1f6;--border:#d8dde6;--text:#1a1a2e;--text-dim:#5a6175;--accent:#2563eb;--accent2:#7c3aed;--green:#059669;--yellow:#d97706;--red:#dc2626;--orange:#ea580c}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+a{color:var(--accent);text-decoration:none;transition:color .2s}a:hover{color:var(--accent2)}
+.container{max-width:1100px;margin:0 auto;padding:0 32px}
+nav{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 0;position:sticky;top:0;z-index:100;backdrop-filter:blur(12px);background:rgba(248,249,252,.92)}
+nav .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+nav .logo{font-family:'Space Mono',monospace;font-weight:700;font-size:16px;color:var(--accent)}
+nav .links{display:flex;gap:16px;font-size:13px;flex-wrap:wrap}
+nav .links a{color:var(--text-dim);padding:4px 0}nav .links a:hover,nav .links a.active{color:var(--accent)}
+.hero{padding:48px 0 32px;border-bottom:1px solid var(--border)}
+.hero h1{font-family:'Space Mono',monospace;font-size:clamp(24px,3.5vw,40px);font-weight:700;letter-spacing:-1px;background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+.hero p{color:var(--text-dim);font-size:15px;max-width:700px}
+.back{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--text-dim);margin-bottom:20px}.back:hover{color:var(--accent)}
+.section{padding:32px 0}
+.section h2{font-family:'Space Mono',monospace;font-size:20px;color:var(--accent);margin-bottom:16px;padding-bottom:8px;border-bottom:1px solid var(--border)}
+.section h3{font-size:17px;font-weight:600;margin:20px 0 10px;color:var(--text)}
+.section h4{font-size:14px;font-weight:600;color:var(--accent2);margin:16px 0 8px}
+.section p,.section li{font-size:14px;color:var(--text-dim);line-height:1.7}
+.section ul{padding-left:20px;margin:8px 0}
+.section li{margin-bottom:6px}
+.section strong{color:var(--text)}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0}
+th{text-align:left;padding:10px 12px;background:var(--surface2);color:var(--text-dim);font-size:11px;text-transform:uppercase;letter-spacing:1px;border-bottom:2px solid var(--border)}
+td{padding:10px 12px;border-bottom:1px solid var(--border)}
+tr:hover{background:rgba(37,99,235,.03)}
+.highlight-row td{background:rgba(37,99,235,.05);font-weight:600}
+.warn{color:var(--red);font-weight:700}
+.good{color:var(--green);font-weight:600}
+.ok{color:var(--yellow)}
+.tabs{display:flex;gap:8px;margin:16px 0;flex-wrap:wrap}
+.tab{padding:8px 18px;border-radius:8px;border:1px solid var(--border);background:var(--surface);cursor:pointer;font-size:13px;font-weight:500;transition:all .2s;color:var(--text-dim)}
+.tab:hover{border-color:var(--accent);color:var(--text)}
+.tab.active{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+.tab-content{display:none}.tab-content.active{display:block;animation:fadeIn .3s}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.stat-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:16px 0}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px;text-align:center}
+.stat-n{font-family:'Space Mono',monospace;font-size:26px;font-weight:700;color:var(--accent)}
+.stat-l{font-size:11px;color:var(--text-dim);text-transform:uppercase;letter-spacing:1px;margin-top:2px}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+a.card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:18px;transition:all .2s;text-decoration:none;color:inherit}
+a.card:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 8px 24px rgba(37,99,235,.1)}
+.card h3{font-size:16px;font-weight:600;margin-bottom:4px;color:var(--text)}.card p{font-size:13px;color:var(--text-dim)}
+.card .meta{font-family:'Space Mono',monospace;font-size:11px;color:var(--accent);margin-top:8px}
+.badge{font-family:'Space Mono',monospace;font-size:10px;font-weight:700;padding:3px 8px;border-radius:5px;display:inline-block;margin-bottom:6px}
+.b-g{background:rgba(5,150,105,.1);color:var(--green)}.b-b{background:rgba(37,99,235,.1);color:var(--accent)}.b-p{background:rgba(124,58,237,.1);color:var(--accent2)}.b-r{background:rgba(220,38,38,.1);color:var(--red)}.b-y{background:rgba(217,119,6,.1);color:var(--yellow)}
+.progress{width:100%;height:4px;background:var(--surface2);border-radius:2px;margin-top:8px;overflow:hidden}
+.progress-fill{height:100%;background:linear-gradient(90deg,var(--green),var(--accent));border-radius:2px}
+.manifesto{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:28px;margin:24px 0}
+.manifesto h3{font-size:18px;color:var(--accent);margin-bottom:12px}
+.manifesto p{font-size:14px;color:var(--text-dim);margin-bottom:12px}
+.manifesto strong{color:var(--text)}
+.vision-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:16px 0}
+.vision-card{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:16px}
+.vision-card h4{font-size:14px;color:var(--accent);margin-bottom:6px}
+.vision-card p{font-size:12px;color:var(--text-dim)}
+.article{max-width:800px;margin:0 auto}
+.article p{font-size:15px;color:var(--text-dim);line-height:1.8;margin-bottom:16px}
+.article h3{font-size:20px;color:var(--text);margin:28px 0 12px}
+.article h4{font-size:16px;color:var(--accent);margin:20px 0 8px}
+.article strong{color:var(--text)}
+.article ul,.article ol{padding-left:24px;margin:12px 0}
+.article li{font-size:14px;color:var(--text-dim);line-height:1.7;margin-bottom:6px}
+.cta-box{background:linear-gradient(135deg,rgba(37,99,235,.06),rgba(124,58,237,.06));border:1px solid var(--accent);border-radius:10px;padding:24px;margin:24px 0;text-align:center}
+.cta-box h4{color:var(--accent);margin-bottom:8px}.cta-box p{font-size:14px;color:var(--text-dim);margin:0}
+.tag{display:inline-block;font-size:11px;padding:3px 10px;border-radius:20px;background:var(--surface);border:1px solid var(--border);color:var(--text-dim);margin:0 4px 4px 0}
+.shopify-section{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:24px;margin:16px 0}
+.shopify-section h3{margin-top:0}
+.config-tool{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:24px;margin:16px 0}
+.config-row{display:flex;align-items:center;gap:16px;padding:12px 0;border-bottom:1px solid var(--border);flex-wrap:wrap}
+.config-row:last-child{border-bottom:none}
+.config-label{font-weight:600;min-width:140px;font-size:14px}
+.config-options{display:flex;gap:8px;flex-wrap:wrap}
+.config-opt{padding:8px 16px;border-radius:8px;border:1px solid var(--border);background:var(--bg);cursor:pointer;font-size:13px;transition:all .2s;color:var(--text-dim)}
+.config-opt:hover{border-color:var(--accent);color:var(--text)}
+.config-opt.selected{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+.config-result{background:linear-gradient(135deg,rgba(37,99,235,.04),rgba(124,58,237,.04));border:1px solid var(--accent);border-radius:10px;padding:24px;margin:20px 0}
+.config-price{font-family:'Space Mono',monospace;font-size:36px;font-weight:700;color:var(--accent)}
+.config-savings{font-size:14px;color:var(--green);margin-top:4px}
+a.file-row{display:flex;align-items:center;gap:12px;padding:12px 16px;background:var(--surface);border:1px solid var(--border);border-radius:8px;margin-bottom:6px;transition:all .2s;text-decoration:none;color:inherit}
+a.file-row:hover{border-color:var(--accent);background:var(--surface2)}
+.file-icon{width:32px;height:32px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0}
+.fi-md{background:rgba(37,99,235,.1);color:var(--accent)}.fi-xlsx{background:rgba(5,150,105,.1);color:var(--green)}.fi-docx{background:rgba(124,58,237,.1);color:var(--accent2)}
+.file-info{flex:1}.file-info h4{font-size:14px;font-weight:600}.file-info p{font-size:12px;color:var(--text-dim)}
+.file-words{font-family:'Space Mono',monospace;font-size:11px;color:var(--accent)}
+.dl-tag{font-size:11px;color:var(--accent);opacity:.6}
+.sev-c{color:var(--red);font-weight:700}.sev-h{color:var(--orange);font-weight:600}.sev-m{color:var(--yellow)}.sev-l{color:var(--green)}
+.st-f{color:var(--green);font-weight:700}.st-o{color:var(--red);font-weight:600}.st-a{color:var(--text-dim)}.st-d{color:var(--yellow)}
+.sub-card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:14px 16px;margin-bottom:8px;transition:all .2s;text-decoration:none;color:inherit}
+.sub-card:hover{border-color:var(--accent);background:var(--surface2);transform:translateX(4px)}
+.sub-card h4{font-size:14px;font-weight:600;color:var(--accent);margin-bottom:2px}
+.sub-card p{font-size:12px;color:var(--text-dim);margin:0}
+.task-check{list-style:none;padding:0;margin:8px 0}
+.task-check li{padding:8px 12px;border-bottom:1px solid var(--border);font-size:13px;color:var(--text-dim)}
+.task-check li::before{content:'☐ ';color:var(--accent);font-weight:700}
+footer{text-align:center;padding:32px;color:var(--text-dim);font-size:12px;border-top:1px solid var(--border);margin-top:32px}
+@media(max-width:768px){.container{padding:0 16px}.card-grid{grid-template-columns:1fr}.stat-row{grid-template-columns:repeat(2,1fr)}nav .links{gap:10px;font-size:12px}}
+</style></head><body><nav><div class="container"><a href="https://zainakhan2.github.io/Retail_Ventures_CC/" class="logo" style="display:flex;align-items:center;gap:8px">🏠 <span>TRAIL SHORTS GTM</span></a><div class="links"><a href="index.html">Dashboard</a><a href="financials.html">Financials</a><a href="tasks.html">Action Plan</a><a href="tracker.html">Tracker</a><a href="gaps.html">Gaps</a><a href="content.html">Content</a></div></div></nav><div class="container"><a href="tasks.html" class="back">← Action Plan</a><div class="hero"><h1>✅ Launch Checklist — Go/No-Go</h1><p>103 items. All red must be YES before launch. Print and tick off.</p></div><div class="section"><h2 style="color:var(--red)">🔴 CRITICAL — Must Be YES (38)</h2><table><tr><th style="width:40px">☐</th><th>Item</th></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Shopify store live (password page ready)</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>All products with correct pricing</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>All product images uploaded (4+ per product)</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Product descriptions proofread</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Size guide published</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Shopify Payments tested (Bogus Gateway)</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Order confirmation email fires</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Shipping rates: UK, EU, International</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Carrier integration working (Evri/Royal Mail)</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Privacy Policy published</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Terms of Service published</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Returns Policy published</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Cookie consent active (CookieYes)</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>UK Ltd incorporated</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>VAT registration submitted</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>EORI number obtained</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Product liability insurance active</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>ICO registration complete</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>GA4 tracking on all pages</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Meta Pixel installed + firing</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Meta CAPI connected</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>TikTok Pixel installed</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Klaviyo connected to Shopify</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Welcome flow active (7 emails)</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Abandoned cart flow active</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Launch email drafted + scheduled</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Inventory counted = Shopify stock</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Packing station set up</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Shipping labels printing</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Insert cards printed</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>200+ units ready to ship</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Founder available full day</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Backup person briefed</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>hello@ email working</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Domain → Shopify correct</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Checkout tested on mobile</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Payment methods all working (Shop Pay, Apple Pay, PayPal)</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Discount code tested</td></tr></table></div><div class="section"><h2 style="color:var(--yellow)">🟡 RECOMMENDED (28)</h2><table><tr><th style="width:40px">☐</th><th>Item</th></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>3+ blog posts published</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>SEO titles on all pages</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>XML sitemap submitted</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Social accounts set up (IG, TikTok, Strava)</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Waitlist 100+ subscribers</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>10+ influencers seeded</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>15+ IG posts</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>10+ TikTok videos</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>UTM tracking configured</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Microsoft Clarity installed</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Kiwi Size Chart app installed</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Judge.me installed</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Shopify Markets (UK, EU, USD)</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>France textile labels on products</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Lighthouse mobile >80</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Favicon uploaded</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>404 page customised</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>OG social images set</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>CS templates created (5)</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Returns RMA ready</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Xero bank feed connected</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Cash flow forecast updated</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>2+ video scripts recorded</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Unboxing tested (order to self)</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>QC on 10% inventory</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>DWR spray test 3 units</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Snap test 3 units</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Compression test 3 liners</td></tr></table></div><div class="section"><h2 style="color:var(--green)">🟢 NICE TO HAVE (14)</h2><table><tr><th style="width:40px">☐</th><th>Item</th></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Referral programme (UpPromote)</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Post-purchase flow (10 emails)</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Win-back flow (4 emails)</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Google Shopping feed</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Meta ads creative (3-5)</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Event calendar planned</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>90-day calendar printed</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>NPS survey ready</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Referral cards in packaging</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Brand guidelines PDF</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Competitor monitoring</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Weekly review template</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Monthly P&L template</td></tr><tr><td style="text-align:center;font-size:16px">☐</td><td>Quarterly VAT dates in calendar</td></tr></table></div></div><footer><a href="https://zainakhan2.github.io/Retail_Ventures_CC/" style="font-weight:700">🏠 Command Center</a> · <a href="files.html">Files</a> · <a href="cashflow.html">Cash Flow</a></footer></body></html>
